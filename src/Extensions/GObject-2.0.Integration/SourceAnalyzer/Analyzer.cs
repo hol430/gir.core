@@ -14,6 +14,7 @@ public class Analyzer : DiagnosticAnalyzer
         GirCore1003.DiagnosticDescriptor,
         GirCore1004.DiagnosticDescriptor,
         GirCore1005.DiagnosticDescriptor,
+        GirCore1006.DiagnosticDescriptor,
     ];
 
     public override void Initialize(AnalysisContext context)
@@ -26,6 +27,7 @@ public class Analyzer : DiagnosticAnalyzer
         RegisterDiagnosticRule<GirCore1003>(context);
         RegisterDiagnosticRule<GirCore1004>(context);
         RegisterDiagnosticRule<GirCore1005>(context);
+        RegisterDiagnosticRule<GirCore1006>(context);
     }
 
     private static void RegisterDiagnosticRule<T>(AnalysisContext context) where T : Rule

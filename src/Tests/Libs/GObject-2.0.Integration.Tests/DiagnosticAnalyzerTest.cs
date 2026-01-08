@@ -53,6 +53,15 @@ public class DiagnosticAnalyzerTest : Test
                                             }
                                             """;
 
+    private const string RaiseGirCore1006 = """
+                                            public class RaiseGirCore1006 : GObject.InitiallyUnowned
+                                            {
+                                                public RaiseGirCore1006() : this()
+                                                {
+                                                }
+                                            }
+                                            """;
+
     private const string NotRaiseGirCore1002 = """
                                                [GObject.Subclass<GObject.Object>]
                                                public partial class NotRaiseGirCore1002
@@ -74,6 +83,7 @@ public class DiagnosticAnalyzerTest : Test
     [DataRow(RaiseGirCore1003, "GirCore1003", true)]
     [DataRow(RaiseGirCore1004, "GirCore1004", true)]
     [DataRow(RaiseGirCore1005, "GirCore1005", true)]
+    [DataRow(RaiseGirCore1006, "GirCore1006", true)]
     [DataRow(NotRaiseGirCore1002, "GirCore1002", false)]
     [DataRow(NotRaiseGirCore1004, "GirCore1004", false)]
     [DataRow(RaiseGirCore1005, "GirCore1004", false)]

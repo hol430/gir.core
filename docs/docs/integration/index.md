@@ -11,3 +11,4 @@ The following nuget packages are available:
 - [GirCore1003](diagnostic/1003.md)
 - [GirCore1004](diagnostic/1004.md)
 - [GirCore1005](diagnostic/1005.md)
+- [GirCore1006](diagnostic/1006.md)
